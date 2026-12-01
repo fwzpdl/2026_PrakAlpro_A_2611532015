@@ -16,12 +16,11 @@ for day, courses in schedule.items():
 
 print(f"Busiest day: {busiest_day} ({most_courses} courses)")
 
-course = input()
+course = input("Enter course: ")
 
 count = 0
 for courses in schedule.values():
     if course in courses:
         count += 1
-
+        
 print(f"{course}: {count} days")
-### mak
