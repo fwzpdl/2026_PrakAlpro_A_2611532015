@@ -1,4 +1,4 @@
-n = int(input())
+n = int(input("Enter: "))
 
 cash = {}
 
@@ -11,6 +11,7 @@ for i in range(n):
     else:
         cash[name] = amount
 
+print()
 for name, total in cash.items():
     print(f"{name}: {total}")
 
@@ -26,4 +27,3 @@ for name, total in cash.items():
         top_total = total
 
 print(f"Top contributor: {top_name} ({top_total})")
-### mdh
